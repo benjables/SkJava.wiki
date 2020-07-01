@@ -5,10 +5,10 @@ skJava is a skript plugin that allows the person to use java syntax, but modifie
 (Syntax had to be modified a bit because the parser didn't like it to be exact)
 
 Some basic things that you can do are:
-%player%.sendMessage{%string%}
-%player%.teleport{%location%}
-set {loc} to new Location{world, x, y, z}
-set {inv} to %player%.createInventory{%number%, %string%}
+* %player%.sendMessage{%string%}
+* %player%.teleport{%location%}
+* set {loc} to new Location{world, x, y, z}
+* set {inv} to %player%.createInventory{%number%, %string%}
 
 Everything will be put in to more detail in later pages.
 
